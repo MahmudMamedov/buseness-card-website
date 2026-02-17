@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Алексей Петров | Senior Full-Stack Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-spinner">
+            <div class="spinner-circle"></div>
+            <div class="spinner-text">Loading</div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">AP</span>
+                <span class="logo-text">Alexey Petrov</span>
+            </a>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home" class="nav-link active"><span>Главная</span></a></li>
+                    <li><a href="#about" class="nav-link"><span>Обо мне</span></a></li>
+                    <li><a href="#expertise" class="nav-link"><span>Экспертиза</span></a></li>
+                    <li><a href="#technologies" class="nav-link"><span>Технологии</span></a></li>
+                    <li><a href="#experience" class="nav-link"><span>Опыт</span></a></li>
+                    <li><a href="#contact" class="nav-link"><span>Контакты</span></a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="menu-toggle" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <div class="logo">AP</div>
+            <button class="mobile-menu-close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <nav class="mobile-nav">
+            <ul>
+                <li><a href="#home" class="mobile-nav-link active">Главная</a></li>
+                <li><a href="#about" class="mobile-nav-link">Обо мне</a></li>
+                <li><a href="#expertise" class="mobile-nav-link">Экспертиза</a></li>
+                <li><a href="#technologies" class="mobile-nav-link">Технологии</a></li>
+                <li><a href="#experience" class="mobile-nav-link">Опыт</a></li>
+                <li><a href="#contact" class="mobile-nav-link">Контакты</a></li>
+            </ul>
+        </nav>
+        <div class="mobile-social">
+            <a href="#" class="social-icon"><i class="fab fa-telegram"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="particle" style="--i:1"></div>
+            <div class="particle" style="--i:2"></div>
+            <div class="particle" style="--i:3"></div>
+            <div class="particle" style="--i:4"></div>
+            <div class="particle" style="--i:5"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge animate__animated animate__fadeInDown">
+                    <span class="badge-text">Senior Developer</span>
+                </div>
+                <h1 class="hero-title animate__animated animate__fadeInUp">
+                    Алексей <span class="highlight">Петров</span>
+                </h1>
+                <div class="hero-subtitle-wrapper animate__animated animate__fadeInUp animate__delay-1s">
+                    <p class="hero-subtitle">Full-Stack Developer & Tech Lead</p>
+                    <div class="typing-text">
+                        <span class="typed-text"></span>
+                        <span class="cursor">&nbsp;</span>
+                    </div>
+                </div>
+                <p class="hero-description animate__animated animate__fadeInUp animate__delay-2s">
+                    Создаю высоконагруженные веб-приложения, оптимизирую бизнес-процессы через технологии и веду команды разработки к успеху.
+                </p>
+                <div class="hero-actions animate__animated animate__fadeInUp animate__delay-3s">
+                    <a href="#contact" class="btn btn-primary btn-glow">
+                        <span>Связаться</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#expertise" class="btn btn-outline">
+                        <span>Мои проекты</span>
+                        <i class="fas fa-briefcase"></i>
+                    </a>
+                </div>
+                <div class="hero-stats animate__animated animate__fadeInUp animate__delay-4s">
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="8">0</div>
+                        <div class="stat-label">Лет опыта</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="120">0</div>
+                        <div class="stat-label">Проектов</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="98">0</div>
+                        <div class="stat-label">% Клиентов</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image animate__animated animate__fadeInRight">
+                <div class="image-wrapper">
+                    <div class="floating-elements">
+                        <div class="floating-element el1"><i class="fab fa-react"></i></div>
+                        <div class="floating-element el2"><i class="fab fa-node-js"></i></div>
+                        <div class="floating-element el3"><i class="fas fa-database"></i></div>
+                        <div class="floating-element el4"><i class="fab fa-aws"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <div class="arrow">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Профессиональный профиль</h2>
+                <p class="section-subtitle">Более 8 лет в IT-индустрии с фокусом на создание масштабируемых решений</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-container">
+                        <div class="main-image"></div>
+                        <div class="image-decoration"></div>
+                        <div class="experience-badge">
+                            <span>8+ лет опыта</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-info">
+                    <h3 class="about-name">Алексей Петров</h3>
+                    <div class="about-title">Senior Full-Stack Developer</div>
+                    
+                    <div class="about-text">
+                        <p>Специализируюсь на разработке высоконагруженных веб-приложений и архитектурных решениях для бизнеса любого масштаба.</p>
+                        <p>Моя экспертиза охватывает полный цикл разработки: от проектирования архитектуры и UI/UX до deployment и DevOps.</p>
+                    </div>
+
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Быстрый старт проектов</h4>
+                                <p>Готовые решения для ускорения разработки</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Безопасность</h4>
+                                <p>Enterprise-уровень защиты данных</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Оптимизация</h4>
+                                <p>Повышение производительности систем</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-actions">
+                        <button class="btn btn-primary modal-trigger" data-modal="resume">
+                            <i class="fas fa-download"></i>
+                            <span>Скачать резюме</span>
+                        </button>
+                        <button class="btn btn-outline modal-trigger" data-modal="certificates">
+                            <i class="fas fa-certificate"></i>
+                            <span>Сертификаты</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section id="expertise" class="section expertise">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Ключевая экспертиза</h2>
+                <p class="section-subtitle">Специализации и основные направления работы</p>
+            </div>
+            <div class="expertise-grid">
+                <!-- Card 1 -->
+                <div class="expertise-card card-glow">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="card-badge">Full-Stack</div>
+                    </div>
+                    <h3 class="card-title">Веб-разработка</h3>
+                    <p class="card-description">
+                        Разработка полного цикла: от проектирования UI/UX до реализации бэкенд-логики и deployment.
+                    </p>
+                    <ul class="card-features">
+                        <li><i class="fas fa-check"></i> React / Vue.js / Next.js</li>
+                        <li><i class="fas fa-check"></i> Node.js / Python / Go</li>
+                        <li><i class="fas fa-check"></i> PostgreSQL / MongoDB / Redis</li>
+                        <li><i class="fas fa-check"></i> Microservices Architecture</li>
+                    </ul>
+                    <button class="card-action modal-trigger" data-modal="webdev">
+                        <span>Подробнее</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <div class="card-hover-effect"></div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="expertise-card card-glow">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="card-badge">PWA</div>
+                    </div>
+                    <h3 class="card-title">Прогрессивные веб-приложения</h3>
+                    <p class="card-description">
+                        Создание приложений, работающих офлайн, с push-уведомлениями и нативной производительностью.
+                    </p>
+                    <ul class="card-features">
+                        <li><i class="fas fa-check"></i> Service Workers</li>
+                        <li><i class="fas fa-check"></i> Web App Manifest</li>
+                        <li><i class="fas fa-check"></i> IndexedDB / Cache API</li>
+                        <li><i class="fas fa-check"></i> App-like UX</li>
+                    </ul>
+                    <button class="card-action modal-trigger" data-modal="pwa">
+                        <span>Подробнее</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <div class="card-hover-effect"></div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="expertise-card card-glow">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <div class="card-badge">Cloud</div>
+                    </div>
+                    <h3 class="card-title">Cloud Architecture</h3>
+                    <p class="card-description">
+                        Проектирование и реализация масштабируемых облачных решений на AWS, Google Cloud, Azure.
+                    </p>
+                    <ul class="card-features">
+                        <li><i class="fas fa-check"></i> AWS Certified Solutions</li>
+                        <li><i class="fas fa-check"></i> Docker & Kubernetes</li>
+                        <li><i class="fas fa-check"></i> Serverless Architecture</li>
+                        <li><i class="fas fa-check"></i> CI/CD Pipelines</li>
+                    </ul>
+                    <button class="card-action modal-trigger" data-modal="cloud">
+                        <span>Подробнее</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <div class="card-hover-effect"></div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="expertise-card card-glow">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="card-badge">Consulting</div>
+                    </div>
+                    <h3 class="card-title">Технический консалтинг</h3>
+                    <p class="card-description">
+                        Аудит IT-инфраструктуры, оптимизация процессов, архитектурные решения и техническое руководство.
+                    </p>
+                    <ul class="card-features">
+                        <li><i class="fas fa-check"></i> Code Review & Audit</li>
+                        <li><i class="fas fa-check"></i> System Architecture</li>
+                        <li><i class="fas fa-check"></i> Team Leadership</li>
+                        <li><i class="fas fa-check"></i> Technical Strategy</li>
+                    </ul>
+                    <button class="card-action modal-trigger" data-modal="consulting">
+                        <span>Подробнее</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <div class="card-hover-effect"></div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="expertise-card card-glow">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="card-badge">Security</div>
+                    </div>
+                    <h3 class="card-title">Кибербезопасность</h3>
+                    <p class="card-description">
+                        Обеспечение безопасности веб-приложений, аудит уязвимостей и внедрение best practices.
+                    </p>
+                    <ul class="card-features">
+                        <li><i class="fas fa-check"></i> OWASP Standards</li>
+                        <li><i class="fas fa-check"></i> Penetration Testing</li>
+                        <li><i class="fas fa-check"></i> Data Encryption</li>
+                        <li><i class="fas fa-check"></i> Security Audit</li>
+                    </ul>
+                    <button class="card-action modal-trigger" data-modal="security">
+                        <span>Подробнее</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <div class="card-hover-effect"></div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="expertise-card card-glow">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="card-badge">AI/ML</div>
+                    </div>
+                    <h3 class="card-title">AI & Machine Learning</h3>
+                    <p class="card-description">
+                        Интеграция AI-моделей, создание рекомендательных систем и обработка естественного языка.
+                    </p>
+                    <ul class="card-features">
+                        <li><i class="fas fa-check"></i> TensorFlow / PyTorch</li>
+                        <li><i class="fas fa-check"></i> NLP & Computer Vision</li>
+                        <li><i class="fas fa-check"></i> Recommendation Systems</li>
+                        <li><i class="fas fa-check"></i> AI API Integration</li>
+                    </ul>
+                    <button class="card-action modal-trigger" data-modal="ai">
+                        <span>Подробнее</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <div class="card-hover-effect"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section id="technologies" class="section technologies">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Технологический стек</h2>
+                <p class="section-subtitle">Инструменты и технологии, которые я использую ежедневно</p>
+            </div>
+            <div class="tech-grid">
+                <!-- Tech Items will be added by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Профессиональный опыт</h2>
+                <p class="section-subtitle">Ключевые вехи в карьере и достижения</p>
+            </div>
+            <div class="timeline">
+                <!-- Timeline items will be added by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Контакты</h2>
+                <p class="section-subtitle">Свяжитесь со мной удобным способом</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Локация</h3>
+                            <p>Москва, Россия</p>
+                            <p class="contact-note">Работаю по всему миру (Remote)</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Телефон</h3>
+                            <a href="tel:+79991234567" class="contact-link">+7 (999) 123-45-67</a>
+                            <button class="contact-action copy-btn" data-text="+79991234567">
+                                <i class="far fa-copy"></i> Скопировать
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-telegram"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Telegram</h3>
+                            <a href="https://t.me/alexeypetrov" target="_blank" class="contact-link">@alexeypetrov</a>
+                            <button class="contact-action" id="openTelegram">
+                                <i class="fab fa-telegram-plane"></i> Написать
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>WhatsApp</h3>
+                            <a href="https://wa.me/79991234567" target="_blank" class="contact-link">+7 (999) 123-45-67</a>
+                            <button class="contact-action" id="openWhatsApp">
+                                <i class="fab fa-whatsapp"></i> Открыть чат
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <a href="mailto:alexey.petrov@example.com" class="contact-link">alexey.petrov@example.com</a>
+                            <button class="contact-action copy-btn" data-text="alexey.petrov@example.com">
+                                <i class="far fa-copy"></i> Скопировать
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Часы работы</h3>
+                            <p>Пн-Пт: 9:00 - 18:00</p>
+                            <p>Сб: 10:00 - 15:00</p>
+                            <p class="contact-note">Ответ в течение 2 часов</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-map">
+                    <div class="map-placeholder">
+                        <div class="map-overlay">
+                            <h3>Доступен для работы</h3>
+                            <p>• В офисе (Москва)</p>
+                            <p>• Удаленно (Worldwide)</p>
+                            <p>• Гибридный формат</p>
+                            <div class="availability">
+                                <div class="status-indicator available"></div>
+                                <span>Сейчас онлайн</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-cta">
+                <div class="cta-content">
+                    <h3>Готовы начать проект?</h3>
+                    <p>Обсудим детали в удобном для вас мессенджере</p>
+                </div>
+                <div class="cta-buttons">
+                    <a href="https://t.me/alexeypetrov" target="_blank" class="btn btn-telegram">
+                        <i class="fab fa-telegram-plane"></i>
+                        <span>Telegram</span>
+                    </a>
+                    <a href="https://wa.me/79991234567" target="_blank" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                    <a href="mailto:alexey.petrov@example.com" class="btn btn-email">
+                        <i class="fas fa-envelope"></i>
+                        <span>Email</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">AP</div>
+                    <p class="footer-text">Senior Full-Stack Developer с фокусом на качество и результат.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-codepen"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Быстрые ссылки</h4>
+                    <ul>
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#about">Обо мне</a></li>
+                        <li><a href="#expertise">Экспертиза</a></li>
+                        <li><a href="#experience">Опыт</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-services">
+                    <h4>Услуги</h4>
+                    <ul>
+                        <li>Веб-разработка</li>
+                        <li>Консалтинг</li>
+                        <li>Архитектура</li>
+                        <li>DevOps</li>
+                        <li>Code Review</li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h4>Подписка</h4>
+                    <p>Получайте insights по веб-разработке</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Ваш email">
+                        <button type="submit">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Алексей Петров. Все права защищены.</p>
+                <div class="footer-legal">
+                    <a href="#" class="legal-link modal-trigger" data-modal="privacy">Политика конфиденциальности</a>
+                    <a href="#" class="legal-link modal-trigger" data-modal="terms">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div class="modal" id="resumeModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-container">
+            <div class="modal-header">
+                <h3>Резюме</h3>
+                <button class="modal-close"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-content">
+                <p>Здесь будет содержимое модального окна с резюме...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <i class="fas fa-check-circle toast-icon"></i>
+            <div class="toast-message">Текст скопирован в буфер обмена</div>
+        </div>
+    </div>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
